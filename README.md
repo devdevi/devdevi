@@ -1,6 +1,11 @@
 # Hi, I’m Devi 👋  
 ### SWE
 
+![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)
+![Nuxt.js](https://img.shields.io/badge/Nuxt-002E3B?style=for-the-badge&logo=nuxt.js&logoColor=00DC82)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+
 I build **scalable, high-performance web applications** with a strong focus on **UX, clean architecture, and maintainability**.
 
 Currently leading frontend development for SaaS platforms, working with modern frameworks and cross-functional teams to deliver real business impact.
